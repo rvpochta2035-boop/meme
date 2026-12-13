@@ -1,24 +1,22 @@
-# MEEP — The Sock Goblin
+# INTERNET DINO — The Offline Invasion
 
-**Ticker concept:** $MEEP  
-**Chain concept:** Solana  
-**Status:** Website and community concept in development. No token contract has been published.
+**Character:** a tiny pixel dinosaur who escaped the offline browser screen to take over the internet.  
+**Ticker concept:** $DINO (concept only; not a live token).  
+**Status:** fan-made meme-community website and story concept.
 
-MEEP is a strange little sock goblin said to live behind the washing machine. It collects missing socks, lost buttons and forgotten crypto wallets. It communicates with one sound: MEEP.
+## The story
+Whenever the internet disappeared, the little dinosaur appeared. He spent years running through an endless desert. Then he discovered Wi-Fi, memes, videos and the enormous digital world. He escaped the browser and decided to conquer the internet — one meme and one repost at a time.
 
 ## Brand
-- Character: fuzzy lime-green goblin with mismatched eyes and a striped sock cape.
-- Palette: near-black, electric lime, ultraviolet.
-- Slogan: ONE SOCK. ONE MEEP. ZERO BRAINCELLS.
-- Community prompt: Where did my other sock go?
+- Character: original pixel-art green dinosaur with an orange scarf.
+- Personality: tiny, stubborn, ambitious, comically overconfident.
+- Slogan: **NO WIFI. NO MERCY.**
+- Mission: **FIRST THE BROWSER. THEN THE WORLD.**
+- Palette: midnight charcoal, electric lime and signal orange.
 
 ## Project files
-- `index.html` — responsive landing page.
-- `docs/story.md` — character lore and community world.
-- `docs/launch-checklist.md` — transparent pre-launch checklist.
-- `docs/social-pack.md` — X bio, posts and meme prompts.
+- `index.html` — responsive landing page with original inline SVG illustrations and the character's story.
+- `docs/story.md` — extended lore and community world.
 
-## Transparency
-This repository does not claim that a token is live, audited, listed, or guaranteed to increase in value. Contract address, supply, allocation, liquidity and launch links remain **TBD** until independently verified and publicly disclosed. Do not send funds to anyone claiming to represent MEEP before official links are published.
-
-MEEP is an entertainment/community concept, not an investment promise.
+## Important
+This is a fan-made fictional meme concept inspired by the familiar offline-browser dinosaur game. It is not affiliated with or endorsed by Google. No live token contract, launch, liquidity, listing or financial return is claimed. Verify any future project links independently.
