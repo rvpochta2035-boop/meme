@@ -16,7 +16,7 @@ Whenever the internet disappeared, the little dinosaur appeared. He spent years 
 
 ## Project files
 - `index.html` — responsive landing page with original inline SVG illustrations and the character's story.
-- `docs/story.md` — extended lore and community world.
+- `docs/internet-dino-story.md` — extended origin story and character lore.
 
 ## Important
 This is a fan-made fictional meme concept inspired by the familiar offline-browser dinosaur game. It is not affiliated with or endorsed by Google. No live token contract, launch, liquidity, listing or financial return is claimed. Verify any future project links independently.
